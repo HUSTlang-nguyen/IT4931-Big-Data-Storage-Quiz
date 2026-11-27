@@ -1,6 +1,6 @@
 # Đối chiếu tài liệu ôn tập và slide IT4931
 
-Slide 2026 là căn cứ chính để chọn chủ đề và kiểm đáp án. Hai tài liệu ôn tập tập trung vào kiến thức nền của Hadoop, HDFS và Spark, với độ phủ hạn chế ở các bài về kiến trúc và hệ thống hiện đại. Bộ quiz bổ sung 93 câu từ slide và chuyển thể 19 câu từ hai nguồn ôn tập.
+Slide 2026 là căn cứ chính để chọn chủ đề và kiểm đáp án. Hai tài liệu ôn tập tập trung vào kiến thức nền của Hadoop, HDFS và Spark, với độ phủ hạn chế ở các bài về kiến trúc và hệ thống hiện đại. Trong 600 câu, 581 câu được biên soạn từ slide và 19 câu được chuyển thể từ hai nguồn ôn tập. Mỗi bài có 40 câu. Phần liên chương gồm 40 câu với tham chiếu từ nhiều lecture.
 
 ## Slide 2026
 

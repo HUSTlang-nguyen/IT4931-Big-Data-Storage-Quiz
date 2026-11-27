@@ -1,11 +1,9 @@
 # IT4931 - Big Data Storage Quiz Bank
 
-Bộ ôn tập **112 câu trắc nghiệm** cho môn Lưu trữ và xử lý dữ liệu lớn, bám theo 14 bài giảng của bộ slide 2026.
+Bộ ôn tập **600 câu trắc nghiệm** cho môn Lưu trữ và xử lý dữ liệu lớn. Có **40 câu cho mỗi bài L01–L14** và **40 câu tổng hợp** qua năm tình huống liên chương. Nguồn chính là bộ slide 2026.
 
-## Cách ôn tập
+1. Mở [mục lục quiz](IT4931_study.md) hoặc [bài liên chương](quiz/mix-lien-chuong.md).
+2. Chọn một đáp án A–D, hoặc chọn đúng số lượng được ghi trên câu nhiều đáp án.
+3. Bấm **Hiện đáp án và giải thích** để kiểm cách suy luận. Dùng mã bài và số trang dẫn trong câu để đọc lại slide.
 
-1. Mở [IT4931_study.md](IT4931_study.md) trên GitHub và chọn bài trong mục lục.
-2. Chọn một đáp án A–D trước khi bấm **Hiện đáp án và giải thích**.
-3. Dùng mã bài và số trang ở đầu câu để đọc lại slide. [Chỉ mục nguồn](course-docs/README.md) ghi tên PDF tương ứng.
-
-Mỗi bài có 8 câu, gồm 3 câu kiến thức nền, 3 câu áp dụng và 2 câu tình huống. Trong 112 câu, 19 câu được chuyển thể từ tài liệu ôn tập và 93 câu được viết mới từ slide. Bộ quiz bao phủ các mục tiêu chính của 14 bài giảng. Phạm vi kiểm tra chính thức do giảng viên công bố.
+Bộ câu hỏi gồm kiến thức nền, bài áp dụng, đọc code, tính tay và chẩn đoán tình huống. [Chỉ mục nguồn](course-docs/README.md) đối chiếu slide theo bài và chỉ ra phần bổ sung ngoài hai PDF ôn tập.
